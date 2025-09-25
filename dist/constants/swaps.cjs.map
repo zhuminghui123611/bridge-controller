@@ -1,0 +1,1 @@
+{"version":3,"file":"swaps.cjs","sourceRoot":"","sources":["../../src/constants/swaps.ts"],"names":[],"mappings":";;;AAAa,QAAA,qBAAqB,GAAG,iCAAiC,CAAC","sourcesContent":["export const SWAPS_API_V2_BASE_URL = 'https://swap.api.cx.metamask.io';\n"]}

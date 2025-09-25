@@ -1,0 +1,1 @@
+{"version":3,"file":"traces.cjs","sourceRoot":"","sources":["../../src/constants/traces.ts"],"names":[],"mappings":";;;AAAA,IAAY,SAGX;AAHD,WAAY,SAAS;IACnB,0DAA6C,CAAA;IAC7C,sDAAyC,CAAA;AAC3C,CAAC,EAHW,SAAS,yBAAT,SAAS,QAGpB","sourcesContent":["export enum TraceName {\n  BridgeQuotesFetched = 'Bridge Quotes Fetched',\n  SwapQuotesFetched = 'Swap Quotes Fetched',\n}\n"]}
